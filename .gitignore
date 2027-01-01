@@ -1,0 +1,12 @@
+# SQLite databases & local field logs
+*.db
+data/field_logs.db
+
+# PyInstaller build artifacts & executable
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.py[cod]
